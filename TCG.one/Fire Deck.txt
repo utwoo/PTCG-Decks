@@ -1,0 +1,38 @@
+## Deck: Battle Party Set - Fire Deck
+## Format: Unlimited
+
+Pokemon (12)
+1 Charizard & Braixen-GX CEC 22
+3 Charmander HIF 7
+2 Charmeleon HIF 8
+1 Charizard TEU 14
+1 Charizard-GX HIF 9
+1 Entei CEC 28
+2 Volcanion SMP SM179
+1 Tauros UNM 164
+
+Trainer (34)
+4 Nest Ball SUM 123
+4 Ultra Ball SLG 68
+2 Rare Candy SUM 129
+2 Pokégear 3.0 UNB 182
+3 Switch SUM 132
+1 Pokémon Communication TEU 152
+1 Fire Crystal UNB 173
+1 Reset Stamp UNM 206
+1 Kiawe BUS 116
+2 Guzma BUS 115
+1 Gladion CIN 95
+4 Cynthia UPR 119
+2 Hau CLS 132
+2 Welder UNB 189
+2 Lillie UPR 125
+1 Judge FLI 108
+1 Fiery Flint DRM 60
+
+Energy (14)
+14 Fire Energy SUM 165
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
