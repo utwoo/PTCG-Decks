@@ -1,0 +1,38 @@
+## Deck: Battle Party Set - Fighting Deck
+## Format: Unlimited
+## URL: https://tcg.one/decks/battle-party-set-fighting-deck/6b29fdb7c2530f60c5388f13
+
+Pokemon (18)
+2 Lucario UPR 67
+2 Lucario-GX SMP SM100
+4 Riolu UNM 115
+1 Garchomp UNM 114
+3 Garchomp UPR 99
+4 Gible UPR 96
+2 Gabite UPR 98
+
+Trainer (30)
+3 Nest Ball SUM 123
+3 Ultra Ball SUM 135
+3 Rare Candy SUM 129
+2 Switch SUM 132
+1 Reset Stamp UNM 206
+1 Rescue Stretcher GRI 130
+1 Karate Belt UNM 201
+1 Choice Helmet LOT 169
+2 Professor Elm's Lecture LOT 188
+1 Cynthia & Caitlin CEC 189
+1 Martial Arts Dojo UNB 179
+2 Guzma BUS 115
+1 Judge FLI 108
+4 Cynthia UPR 119
+2 Hau CLS 132
+2 Lillie UPR 125
+
+Energy (12)
+4 Double Colorless Energy SUM 136
+8 Fighting Energy SUM 169
+
+Total: 60
+
+## Make and play your own decks at https://tcg.one

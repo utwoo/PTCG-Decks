@@ -1,0 +1,34 @@
+## Deck: Battle Party Set - Psychic Deck
+## Format: Unlimited
+
+Pokemon (18)
+4 Koffing CEC 76
+4 Weezing CEC 77
+3 Shuppet CLS 63
+2 Banette-GX CLS 66
+1 Banette CLS 65
+1 Rotom CEC 86
+2 Giratina SMP SM151
+1 Zangoose CEC 173
+
+Trainer (30)
+1 Escape Rope BUS 114
+2 Ultra Ball SUM 135
+2 Switch SUM 132
+4 Mysterious Treasure FLI 113
+1 Reset Stamp UNM 206
+1 Rescue Stretcher GRI 130
+3 Spell Tag LOT 190
+4 Sightseer LOT 189
+2 Guzma BUS 115
+1 Giovanni's Exile HIF 57
+1 Judge FLI 108
+4 Cynthia UPR 119
+4 Roxie CEC 205
+
+Energy (12)
+12 Psychic Energy SUM 168
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

@@ -1,0 +1,38 @@
+## Deck: Battle Party Set - Water Deck
+## Format: Unlimited
+
+Pokemon (13)
+1 Blastoise & Piplup-GX CEC 38
+3 Magikarp CIN 17
+1 Gyarados DRM 20
+1 Gyarados-GX HIF 16
+2 Wooper DRM 25
+2 Quagsire DRM 26
+1 Kyogre CLS 46
+1 Keldeo SLG 26
+1 Bruxish SUM 48
+
+Trainer (33)
+2 Aqua Patch GRI 119
+2 Switch Raft DRM 62
+1 Energy Retrieval SUM 116
+3 Nest Ball SUM 123
+4 Ultra Ball SUM 135
+2 Pokégear 3.0 UNB 182
+2 Pokémon Communication TEU 152
+1 Reset Stamp UNM 206
+1 Dashing Pouch CIN 92
+2 Guzma BUS 115
+1 Gladion CIN 95
+1 Judge FLI 108
+4 Cynthia UPR 119
+4 Hau CLS 132
+1 Crasher Wake FLI 104
+2 Lillie UPR 125
+
+Energy (14)
+14 Water Energy SUM 166
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

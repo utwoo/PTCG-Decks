@@ -3,13 +3,13 @@
 
 Pokemon (12)
 1 Charizard & Braixen-GX CEC 22
-3 Charmander HIF 7
 2 Charmeleon HIF 8
 1 Charizard TEU 14
 1 Charizard-GX HIF 9
 1 Entei CEC 28
 2 Volcanion SMP SM179
 1 Tauros UNM 164
+3 Charmander BUS 18a
 
 Trainer (34)
 4 Nest Ball SUM 123
@@ -36,3 +36,4 @@ Energy (14)
 Total: 60
 
 ## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b29f64ec2530f60c5388ebe

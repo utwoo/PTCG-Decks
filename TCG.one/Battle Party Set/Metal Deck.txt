@@ -1,0 +1,37 @@
+## Deck: Battle Party Set - Metal Deck
+## Format: Unlimited
+
+Pokemon (18)
+4 Onix CEC 105
+4 Steelix CEC 139
+1 Aggron UNB 125
+1 Metagross CLS 95
+1 Celesteela CLS 100
+1 Melmetal SMP SM181
+3 Lickitung UNM 161
+2 Lickilicky UNM 162
+1 Snorlax UNB 158
+
+Trainer (30)
+1 Energy Loto GRI 122
+3 Timer Ball SUM 134
+4 Nest Ball SUM 123
+2 Switch SUM 132
+1 Reset Stamp UNM 206
+4 Lure Ball CLS 138
+1 Rescue Stretcher GRI 130
+4 Poké Maniac UNM 204
+2 Guzma BUS 115
+2 Cynthia UPR 119
+1 Brock's Grit TEU 135
+2 Hau CLS 132
+1 Wicke BUS 127
+2 Lillie UPR 125
+
+Energy (12)
+4 Double Colorless Energy SUM 136
+8 Metal Energy SUM 171
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

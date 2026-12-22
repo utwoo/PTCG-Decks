@@ -1,0 +1,36 @@
+## Deck: Battle Party Set - Grass Deck
+## Format: Unlimited
+
+Pokemon (12)
+1 Venusaur & Snivy-GX CEC 1
+3 Bulbasaur SLG 1
+2 Ivysaur SLG 2
+2 Venusaur SLG 3
+1 Pinsir-GX HIF 6
+1 Pinsir SUM 6
+1 Shaymin SLG 7
+1 Tapu Bulu LOT 37
+
+Trainer (34)
+2 Energy Switch SUM 117
+4 Ultra Ball SUM 135
+2 Rare Candy SUM 129
+2 Pokégear 3.0 UNB 182
+3 Switch SUM 132
+1 Pokémon Communication TEU 152
+1 Reset Stamp UNM 206
+4 Net Ball LOT 187
+1 Gardenia UPR 124
+2 Guzma BUS 115
+1 Gladion CIN 95
+1 Judge FLI 108
+4 Cynthia UPR 119
+4 Hau CLS 132
+2 Lillie UPR 125
+
+Energy (14)
+14 Grass Energy SUM 164
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

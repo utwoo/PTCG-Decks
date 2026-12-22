@@ -1,0 +1,38 @@
+## Deck: Battle Party Set - Darkness Deck
+## Format: Unlimited
+## URL: https://tcg.one/decks/battle-party-set-darkness-deck/6b29fabbc2530f60c5388ef0
+
+Pokemon (14)
+4 Larvitar LOT 115
+4 Pupitar LOT 116
+1 Alolan Grimer UNM 127
+1 Tyranitar-GX LOT 121
+2 Tyranitar TEU 85
+1 Sableye UNM 133
+1 Yveltal SLG 54
+
+Trainer (32)
+1 Energy Loto GRI 122
+2 Nest Ball SUM 123
+4 Ultra Ball SUM 135
+2 Pokégear 3.0 UNB 182
+2 Switch SUM 132
+2 Pokémon Communication TEU 152
+1 Reset Stamp UNM 206
+1 Rescue Stretcher GRI 130
+1 Exp. Share SUM 118
+2 Guzma BUS 115
+1 Judge FLI 108
+4 Cynthia UPR 119
+2 Steven's Resolve CLS 145
+4 Hau CLS 132
+2 Lillie UPR 125
+1 Devoured Field CIN 93
+
+Energy (14)
+2 Double Colorless Energy SUM 136
+12 Darkness Energy SUM 170
+
+Total: 60
+
+## Make and play your own decks at https://tcg.one

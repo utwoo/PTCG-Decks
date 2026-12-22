@@ -1,0 +1,34 @@
+## Deck: Battle Party Set - Lightning Deck
+## Format: Unlimited
+
+Pokemon (18)
+4 Pikachu CEC 66
+4 Raichu CEC 67
+4 Pachirisu UPR 49
+4 Emolga TEU 46
+1 Dedenne LOT 84
+1 Togedemaru SMP SM44
+
+Trainer (28)
+1 Energy Recycler GRI 123
+2 Electropower LOT 172
+2 Nest Ball SUM 123
+3 Ultra Ball SUM 135
+2 Switch SUM 132
+2 Pokémon Communication TEU 152
+1 Reset Stamp UNM 206
+1 Rescue Stretcher GRI 130
+2 Guzma BUS 115
+4 Volkner UPR 135
+2 Hau CLS 132
+1 Wicke BUS 127
+2 Roxie CEC 205
+1 Rosa CEC 204
+2 Lillie UPR 125
+
+Energy (14)
+14 Lightning Energy SUM 167
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
