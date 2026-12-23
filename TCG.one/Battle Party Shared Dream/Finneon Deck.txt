@@ -1,0 +1,32 @@
+## Deck: Battle Party SD - Finneon Deck
+## Format: Unlimited
+
+Pokemon (16)
+4 Seel CRZ 29
+4 Dewgong LOR 34
+1 Horsea BST 31
+1 Seadra LOR 36
+2 Finneon LOR 40
+2 Bidoof CRZ 111
+2 Bibarel BRS 121
+
+Trainer (28)
+2 Super Rod PAL 188
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+1 Hisuian Heavy Ball ASR 146
+2 Switch MEG 130
+1 Judge FLI 108
+4 Cynthia's Ambition BRS 138
+2 Candice SIT 152
+3 Youngster SVI 198
+1 Roxanne ASR 150
+2 Professor's Research (Professor Oak) CEL 023
+2 Boss's Orders ASC 183
+
+Energy (16)
+16 Water Energy SUM 166
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

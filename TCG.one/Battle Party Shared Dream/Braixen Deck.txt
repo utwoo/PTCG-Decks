@@ -1,0 +1,35 @@
+## Deck: Battle Party SD - Braixen Deck
+## Format: Unlimited
+
+Pokemon (15)
+4 Fennekin SIT 25
+4 Braixen SIT 26
+1 Delphox SIT 27
+3 Espurr SIT 81
+2 Meowstic SIT 82
+1 Drampa BST 119
+
+Trainer (35)
+2 Energy Loto GRI 122
+1 Super Rod PAL 188
+1 Pal Pad SVI 182
+4 Nest Ball SVI 181
+3 Ultra Ball SVI 196
+2 Switch MEG 130
+3 Rescue Carrier EVS 154
+4 Level Ball BST 129
+1 Raihan EVS 152
+1 Judge FLI 108
+4 Cynthia's Ambition BRS 138
+4 Serena SIT 164
+2 Youngster SVI 198
+1 Roxanne ASR 150
+2 Boss's Orders ASC 183
+
+Energy (10)
+4 Double Turbo Energy BRS 151
+6 Fire Energy SUM 165
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

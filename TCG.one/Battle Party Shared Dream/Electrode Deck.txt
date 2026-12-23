@@ -1,0 +1,36 @@
+## Deck: Battle Party SD - Electrode Deck
+## Format: Unlimited
+
+Pokemon (15)
+4 Voltorb MEW 100
+4 Electrode MEW 101
+3 Snorlax MEW 143
+2 Bidoof CRZ 111
+2 Bibarel CRZ GG25
+
+Trainer (37)
+1 Super Rod PAL 188
+2 Tool Box LOR 168
+2 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+2 Switch MEG 130
+2 Rescue Carrier EVS 154
+4 Level Ball BST 129
+1 Digging Gloves EVS 145
+1 Cleansing Gloves BRS 136
+2 Exp. Share SVI 174
+1 Weeding Gloves CRE 155
+1 Fire-Resistant Gloves CRE 138
+4 Leftovers MEW 163
+1 Raihan EVS 152
+1 Judge FLI 108
+4 Cynthia's Ambition BRS 138
+2 Professor's Research (Professor Oak) CEL 023
+2 Boss's Orders ASC 183
+
+Energy (8)
+8 Lightning Energy SUM 167
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

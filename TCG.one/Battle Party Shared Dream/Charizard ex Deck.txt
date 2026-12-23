@@ -1,0 +1,33 @@
+## Deck: Battle Party SD - Charizard ex Deck
+## Format: Unlimited
+
+Pokemon (15)
+4 Charmander MEW 4
+3 Charmeleon MEW 5
+1 Charizard PGO 10
+2 Charizard ex MEW 6
+2 Moltres BRS 21
+1 Entei CRZ 21
+1 Victini MCD22 5
+1 Heatmor BST 26
+
+Trainer (30)
+1 Super Rod PAL 188
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+3 Rare Candy SVI 191
+2 Switch MEG 130
+2 Kindler BRS 143
+1 Judge FLI 108
+2 Cynthia's Ambition BRS 138
+4 Youngster SVI 198
+3 Professor's Research (Professor Oak) CEL 023
+2 Boss's Orders ASC 183
+2 Magma Basin BRS 144
+
+Energy (15)
+15 Fire Energy SUM 165
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

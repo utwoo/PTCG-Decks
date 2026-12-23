@@ -1,0 +1,34 @@
+## Deck: Battle Party SD - Venusaur ex Deck
+## Format: Unlimited
+
+Pokemon (14)
+3 Bulbasaur MEW 1
+2 Ivysaur MEW 2
+2 Venusaur ex MEW 3
+1 Hisuian Voltorb ASR 2
+2 Kricketot ASR 9
+2 Kricketune CRZ GG02
+1 Zarude CRZ 16
+1 Calyrex CRZ 17
+
+Trainer (32)
+1 Super Rod PAL 188
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+2 Rare Candy SVI 191
+3 Switch MEG 130
+2 Exp. Share BST 126
+1 Judge FLI 108
+4 Youngster SVI 198
+2 Gardenia's Vigor ASR 143
+3 Professor's Research (Professor Oak) CEL 023
+2 Arven SVI 166
+2 Boss's Orders ASC 183
+2 Mesagoza SVI 178
+
+Energy (14)
+14 Grass Energy SUM 164
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

@@ -1,0 +1,35 @@
+## Deck: Battle Party SD - Blastoise ex Deck
+## Format: Unlimited
+
+Pokemon (13)
+3 Squirtle SCR 148
+2 Wartortle MEW 171
+2 Blastoise ex MEW 200
+1 Articuno SIT 36
+2 Hisuian Basculin ASR 43
+1 Hisuian Basculegion LOR 45
+1 Keldeo CRZ GG07
+1 Bruxish SVI 51
+
+Trainer (34)
+3 Energy Retrieval CRZ 127
+1 Energy Search SSH 161
+1 Super Rod PAL 188
+4 Nest Ball SVI 181
+3 Ultra Ball SVI 196
+2 Rare Candy MEG 125
+2 Switch MEG 130
+4 Irida ASR 147
+1 Judge FLI 108
+2 Cynthia's Ambition BRS 138
+4 Youngster SVI 198
+3 Professor's Research (Professor Oak) CEL 023
+2 Boss's Orders ASC 183
+2 Lake Acuity LOR 160
+
+Energy (13)
+13 Water Energy SUM 166
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
