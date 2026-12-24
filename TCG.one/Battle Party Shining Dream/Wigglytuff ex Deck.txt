@@ -1,0 +1,37 @@
+## Deck: Battle Party Shining Dream - Wigglytuff ex Deck
+## Format: Unlimited
+
+Pokemon (13)
+2 Wigglytuff PAF 147
+4 Jigglypuff MEW 39
+2 Wigglytuff ex MEW 187
+1 Farfetch'd MEW 83
+2 Snorlax LOR 143
+1 Lugia CEL 022
+1 Shaymin CRZ 115
+
+Trainer (33)
+2 Energy Loto GRI 122
+1 Super Rod PAL 188
+1 Pal Pad SSH 172
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+2 Pokégear 3.0 UNB 182
+2 Switch SVI 194
+2 Rigid Band MEW 165
+3 Youngster SVI 198
+2 Cheren's Care BRS 134
+2 Iono PAF 80
+4 Professor's Research SHF 60
+2 Arven SVI 166
+2 Boss's Orders RCL 154
+
+Energy (14)
+2 Jet Energy PAL 190
+4 Therapeutic Energy PAL 193
+4 Double Turbo Energy BRS 151
+4 Lucky Energy CRE 158
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

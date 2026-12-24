@@ -1,0 +1,34 @@
+## Deck: Battle Party Shining Dream - Annihilape ex Deck
+## Format: Unlimited
+
+Pokemon (13)
+4 Mankey PAF 45
+2 Primeape SVI 108
+2 Annihilape SVI 109
+2 Annihilape ex SVP 32
+1 Paldean Tauros PAL 218
+1 Hawlucha SIT 98
+1 Passimian PAL 118
+
+Trainer (35)
+4 Gutsy Pickaxe ASR 145
+1 Super Rod PAL 188
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+3 Rare Candy SVI 191
+2 Switch SVI 194
+2 Level Ball BST 129
+2 Defiance Band SVI 169
+1 Grant ASR 144
+4 Youngster SVI 198
+1 Roxanne ASR 150
+2 Iono PAF 80
+3 Professor's Research SHF 60
+2 Boss's Orders RCL 154
+
+Energy (12)
+12 Fighting Energy SUM 169
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

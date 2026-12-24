@@ -1,0 +1,33 @@
+## Deck: Battle Party Shining Dream - Keldeo Deck
+## Format: Unlimited
+
+Pokemon (13)
+4 Virizion SIT 14
+3 Keldeo SIT 46
+2 Terrakion SIT 97
+3 Cobalion SIT 126
+1 Farfetch'd BRS 115
+
+Trainer (33)
+2 Energy Loto GRI 122
+2 Super Rod PAL 188
+3 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+2 Switch SVI 194
+2 Bravery Charm PAL 173
+2 Raihan EVS 152
+4 Cynthia's Ambition BRS 138
+2 Youngster SVI 198
+2 Iono PAF 80
+4 Professor's Research SHF 60
+2 Boss's Orders RCL 154
+2 Artazon PAL 171
+
+Energy (14)
+4 Double Turbo Energy BRS 151
+7 Water Energy SUM 166
+3 Fighting Energy SUM 169
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

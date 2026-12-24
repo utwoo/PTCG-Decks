@@ -1,0 +1,33 @@
+## Deck: Battle Party Shining Dream - Kingdra Deck
+## Format: Unlimited
+
+Pokemon (19)
+1 Wartortle PGO 16
+3 Squirtle SWSHP SWSH233
+2 Blastoise PGO 17
+4 Horsea SHF 20
+2 Seadra BST 32
+4 Kingdra BST 33
+1 Articuno SIT 36
+2 Manaphy SHF 24
+
+Trainer (29)
+2 Super Rod PAL 188
+4 Ultra Ball SVI 196
+4 Rare Candy SVI 191
+2 Switch SVI 194
+4 Level Ball BST 129
+4 Irida ASR 147
+3 Cynthia's Ambition BRS 138
+2 Youngster SVI 198
+2 Iono PAF 80
+2 Boss's Orders RCL 154
+
+Energy (12)
+2 Gift Energy LOR 171
+2 Reversal Energy PAL 192
+8 Water Energy SUM 166
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

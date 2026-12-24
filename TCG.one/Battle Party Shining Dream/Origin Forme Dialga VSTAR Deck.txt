@@ -1,0 +1,34 @@
+## Deck: Battle Party Shining Dream - Origin Forme Dialga V
+## Format: Unlimited
+
+Pokemon (15)
+3 Magnemite ASR 105
+2 Magneton ASR 106
+3 Magnezone ASR 107
+2 Origin Forme Dialga V ASR 113
+2 Origin Forme Dialga VSTAR ASR 210
+1 Durant FST 184
+1 Zacian CRZ 94
+1 Zamazenta V CRZ 98
+
+Trainer (31)
+1 Energy Recycler BST 124
+1 Super Rod PAL 188
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+2 Battle VIP Pass FST 225
+2 Rare Candy SVI 191
+2 Switch SVI 194
+2 Adaman ASR 135
+3 Youngster SVI 198
+2 Iono PAF 80
+4 Professor's Research SHF 60
+2 Boss's Orders RCL 154
+2 Crystal Cave EVS 144
+
+Energy (14)
+14 Metal Energy SUM 171
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

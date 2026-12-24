@@ -1,0 +1,33 @@
+## Deck: Battle Party Shining Dream - Lycanroc Deck
+## Format: Unlimited
+
+Pokemon (14)
+1 Hitmontop BRS 72
+2 Riolu SVI 215
+2 Lucario PAF 174
+1 Sawk BRS 81
+4 Rockruff CRZ 73
+3 Lycanroc CRZ 74
+1 Tornadus BRS 126
+
+Trainer (34)
+4 Crushing Hammer SVI 168
+1 Super Rod PAL 188
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+2 Pokégear 3.0 UNB 182
+2 Switch SVI 194
+2 Rugged Helmet CRE 152
+1 Giovanni's Charisma MEW 161
+4 Cynthia's Ambition BRS 138
+2 Team Star Grunt SVI 195
+2 Iono PAF 80
+4 Professor's Research SHF 60
+2 Boss's Orders RCL 154
+
+Energy (12)
+12 Fighting Energy SUM 169
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

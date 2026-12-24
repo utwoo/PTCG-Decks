@@ -1,0 +1,35 @@
+## Deck: Battle Party Shining Dream - Kyurem Deck
+## Format: Unlimited
+
+Pokemon (14)
+1 Lapras CRZ GG05
+1 Kyogre CRZ 36
+1 Palkia PAR 40
+3 Frigibax PAL 208
+2 Arctibax PAF 129
+3 Baxcalibur SVP 19
+1 Cleffa OBF 202
+2 Kyurem EVS 116
+
+Trainer (32)
+3 Superior Energy Retrieval PAL 189
+1 Letter of Encouragement OBF 189
+1 Super Rod PAL 188
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+2 Rare Candy SVI 191
+2 Switch SVI 194
+2 Irida ASR 147
+4 Cynthia's Ambition BRS 138
+3 Youngster SVI 198
+2 Iono PAF 80
+2 Boss's Orders RCL 154
+2 Skaters' Park FST 242
+
+Energy (14)
+12 Water Energy SUM 166
+2 Metal Energy SUM 171
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

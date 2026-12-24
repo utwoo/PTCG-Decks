@@ -1,0 +1,34 @@
+## Deck: Battle Party Shining Dream -  Entei V Deck
+## Format: Unlimited
+
+Pokemon (14)
+3 Ponyta MEW 77
+3 Rapidash SWSHP SWSH270
+2 Moltres SWSHP SWSH185
+2 Entei V BRS 22
+1 Ho-Oh CEL 001
+1 Heatmor OBF 39
+1 Volcanion PAR 22
+1 Shaymin CRE 123
+
+Trainer (33)
+4 Energy Retrieval SVI 171
+1 Super Rod PAL 188
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+2 Switch SVI 194
+2 Bravery Charm PAL 173
+2 Kindler BRS 143
+1 Judge FLI 108
+4 Youngster SVI 198
+1 Iono PAF 80
+4 Professor's Research SHF 60
+2 Boss's Orders RCL 154
+2 Magma Basin BRS 144
+
+Energy (13)
+13 Fire Energy SUM 165
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

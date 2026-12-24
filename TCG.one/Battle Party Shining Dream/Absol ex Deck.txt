@@ -1,0 +1,33 @@
+## Deck: Battle Party Shining Dream - Absol ex Deck
+## Format: Unlimited
+
+Pokemon (12)
+1 Galarian Moltres SWSHP SWSH284
+2 Absol ex OBF 135
+3 Sandile SIT 111
+2 Krokorok SIT 112
+2 Krookodile SIT 113
+1 Bombirdier SVI 138
+1 Cyclizar SVI 164
+
+Trainer (34)
+1 Super Rod PAL 188
+2 Grabber MEW 162
+4 Dark Patch ASR 139
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+2 Switch SVI 194
+3 Cursed Duster PAR 161
+3 Judge FLI 108
+3 Youngster SVI 198
+2 Iono PAF 80
+4 Professor's Research SHF 60
+2 Boss's Orders RCL 154
+
+Energy (14)
+2 Double Turbo Energy BRS 151
+12 Darkness Energy SUM 170
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

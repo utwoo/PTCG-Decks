@@ -1,0 +1,33 @@
+## Deck: Battle Party Shining Dream - Flareon VMAX Deck
+## Format: Unlimited
+
+Pokemon (11)
+1 Paldean Tauros PAF 111
+2 Flareon V SWSHP SWSH179
+2 Flareon VMAX SWSHP SWSH180
+1 Moltres SWSHP SWSH185
+2 Numel PAF 11
+2 Camerupt OBF 32
+1 Cyclizar SVP 96
+
+Trainer (31)
+2 Energy Recycler BST 124
+2 Switching Cups EVS 162
+1 Super Rod PAL 188
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+2 Switch SVI 194
+4 Youngster SVI 198
+2 Iono PAF 80
+3 Professor's Research SHF 60
+2 Boss's Orders RCL 154
+2 Raifort TWM 161
+2 Magma Basin BRS 144
+1 Elemental Badge EVS 147
+
+Energy (18)
+18 Fire Energy SUM 165
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

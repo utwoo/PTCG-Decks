@@ -1,0 +1,33 @@
+## Deck: Battle Party Shining Dream - Hisuian Lilligant VST
+## Format: Unlimited
+
+Pokemon (18)
+3 Bulbasaur PGO 1
+2 Venusaur PGO 3
+2 Ivysaur PGO 2
+2 Roselia LOR 14
+2 Roserade LOR 15
+1 Tropius EVS 6
+2 Hisuian Lilligant V ASR 162
+2 Hisuian Lilligant VSTAR ASR 18
+1 Zarude CRZ 16
+1 Squawkabilly SVI 162
+
+Trainer (28)
+2 Energy Switch MEG 115
+1 Super Rod PAL 188
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+2 Switch SVI 194
+3 Youngster SVI 198
+4 Gardenia's Vigor ASR 143
+2 Iono PAF 80
+4 Professor's Research SHF 60
+2 Boss's Orders RCL 154
+
+Energy (14)
+14 Grass Energy SUM 164
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

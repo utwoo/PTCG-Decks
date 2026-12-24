@@ -1,0 +1,33 @@
+## Deck: Battle Party Shining Dream - Copperajah ex Deck
+## Format: Unlimited
+
+Pokemon (13)
+2 Ferroseed PAR 127
+2 Ferrothorn PAR 128
+1 Galarian Stunfisk LOR 127
+1 Klefki FST 186
+3 Cufant PAL 149
+2 Copperajah ex PAL 150
+1 Zacian PAR 136
+1 Tauros CRZ 106
+
+Trainer (32)
+1 Super Rod PAL 188
+2 Damage Pump LOR 156
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+4 Switch SVI 194
+2 Exp. Share SVI 174
+2 Geeta OBF 188
+3 Youngster SVI 198
+2 Iono PAF 80
+4 Professor's Research SHF 60
+2 Arven SVI 166
+2 Boss's Orders RCL 154
+
+Energy (15)
+15 Metal Energy SUM 171
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

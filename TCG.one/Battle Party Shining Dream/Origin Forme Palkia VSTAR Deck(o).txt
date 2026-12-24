@@ -1,0 +1,36 @@
+## Deck: Battle Party Shining Dream - Origin Forme Palkia V
+## Format: Unlimited
+
+Pokemon (14)
+1 Starmie V ASR 166
+1 Paldean Tauros PAF 120
+2 Origin Forme Palkia V ASR 167
+2 Origin Forme Palkia VSTAR ASR 208
+2 Hisuian Basculin ASR 43
+2 Hisuian Basculegion SWSHP SWSH205
+1 Eiscue SWSHP SWSH128
+1 Glastrier LOR 51
+1 Keldeo SIT 46
+1 Lapras CRE 29
+
+Trainer (32)
+1 Super Rod PAL 188
+4 Nest Ball PAF 84
+4 Ultra Ball SVI 196
+2 Switch SVI 194
+4 Irida ASR 147
+2 Youngster SVI 198
+2 Iono PAF 80
+4 Professor's Research SHF 60
+2 Boss's Orders RCL 154
+2 Melony CRE 146
+2 Lake Acuity LOR 160
+2 Battle VIP Pass FST 225
+1 Energy Search SVI 172
+
+Energy (14)
+14 Water Energy SUM 166
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

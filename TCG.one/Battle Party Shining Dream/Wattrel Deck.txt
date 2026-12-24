@@ -1,0 +1,31 @@
+## Deck: Battle Party Shining Dream - Wattrel Deck
+## Format: Unlimited
+
+Pokemon (16)
+4 Wattrel PAF 145
+1 Kilowattrel PAF 146
+4 Murkrow PAF 181
+3 Ditto CRZ GG22
+4 Flamigo PAF 211
+
+Trainer (32)
+4 Trekking Shoes ASR 156
+1 Super Rod PAL 188
+4 Ultra Ball SVI 196
+2 Hisuian Heavy Ball ASR 146
+2 Rescue Carrier EVS 154
+4 Level Ball BST 129
+2 Cynthia's Ambition BRS 138
+4 Kamado ASR 149
+2 Iono PAF 80
+1 Thorton LOR 167
+4 Professor's Research SHF 60
+2 Boss's Orders RCL 154
+
+Energy (12)
+2 Double Turbo Energy BRS 151
+10 Darkness Energy SUM 170
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

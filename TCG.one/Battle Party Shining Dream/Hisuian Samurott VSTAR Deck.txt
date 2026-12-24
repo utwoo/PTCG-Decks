@@ -1,0 +1,35 @@
+## Deck: Battle Party Shining Dream -  Hisuian Samurott VST
+## Format: Unlimited
+
+Pokemon (12)
+1 Hawlucha SIT 98
+2 Koffing MEW 109
+2 Weezing MEW 110
+1 Seviper PAL 137
+1 Darkrai LOR 120
+2 Hisuian Samurott V CRZ GG51
+2 Hisuian Samurott VSTAR CRZ GG52
+1 Chatot CRZ 112
+
+Trainer (34)
+1 Energy Search SVI 172
+1 Super Rod PAL 188
+4 Dark Patch ASR 139
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+2 Switch SVI 194
+2 Level Ball BST 129
+2 Rocky Helmet VIV 159
+1 Agatha CRE 129
+3 Youngster SVI 198
+2 Iono PAF 80
+4 Professor's Research SHF 60
+2 Arven SVI 166
+2 Boss's Orders RCL 154
+
+Energy (14)
+14 Darkness Energy SUM 170
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
