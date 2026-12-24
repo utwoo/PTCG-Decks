@@ -1,0 +1,36 @@
+## Deck: Battle Party SD - Dragapult Deck
+## Format: Unlimited
+
+Pokemon (18)
+2 Shelmet FST 13
+1 Accelgor FST 14
+1 Oricorio FST 42
+1 Eiscue BRS 44
+1 Meloetta FST 124
+1 Oricorio SWSHP SWSH210
+4 Dreepy FST 128
+3 Drakloak FST 129
+4 Dragapult FST 130
+
+Trainer (32)
+1 Super Rod PAL 188
+4 Ultra Ball SVI 196
+3 Power Tablet FST 236
+2 Rare Candy SVI 191
+2 Switch SVI 194
+1 Rescue Carrier EVS 154
+4 Level Ball BST 129
+1 Judge FLI 108
+2 Cynthia's Ambition BRS 138
+4 Youngster SVI 198
+3 Professor's Research (Professor Oak) CEL 023
+2 Boss's Orders ASC 183
+3 Chili & Cilan & Cress FST 227
+
+Energy (10)
+4 Fusion Strike Energy FST 244
+6 Psychic Energy SUM 168
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

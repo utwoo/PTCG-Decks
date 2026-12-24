@@ -1,0 +1,35 @@
+## Deck: Battle Party SD - Arbok ex Deck
+## Format: Unlimited
+
+Pokemon (13)
+3 Ekans MEW 23
+2 Arbok ex MEW 185
+1 Galarian Moltres SWSHP SWSH284
+1 Absol ASR 97
+1 Morpeko BST 98
+2 Altaria EVS 106
+2 Swablu SIT 142
+1 Skwovet PAF 205
+
+Trainer (33)
+1 Super Rod PAL 188
+4 Dark Patch ASR 139
+1 Pal Pad SVI 182
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+2 Switch SVI 194
+2 Spirit Mask EVS 160
+1 Sidney FST 241
+2 Judge FLI 108
+2 Cynthia's Ambition BRS 138
+3 Youngster SVI 198
+1 Roxanne ASR 150
+4 Professor's Research (Professor Oak) CEL 023
+2 Boss's Orders ASC 183
+
+Energy (14)
+14 Darkness Energy SUM 170
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

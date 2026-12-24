@@ -1,0 +1,33 @@
+## Deck: Battle Party SD - Machamp VMAX Deck
+## Format: Unlimited
+
+Pokemon (12)
+2 Machamp V ASR 171
+2 Machamp VMAX ASR 73
+1 Galarian Zapdos SWSHP SWSH283
+3 Riolu CRZ 71
+3 Lucario SWSHP SWSH186
+1 Falinks LOR 110
+
+Trainer (34)
+2 Energy Switch MEG 115
+1 Energy Recycler BST 124
+4 Gutsy Pickaxe ASR 145
+1 Super Rod PAL 188
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+3 Switch SVI 194
+1 Raihan EVS 152
+1 Grant ASR 144
+1 Judge FLI 108
+2 Cynthia's Ambition BRS 138
+4 Youngster SVI 198
+4 Professor's Research (Professor Oak) CEL 023
+2 Boss's Orders ASC 183
+
+Energy (14)
+14 Fighting Energy SUM 169
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

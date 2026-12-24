@@ -1,0 +1,41 @@
+## Deck: Battle Party Shared Dream -  Sylveon VMAX Deck
+## Format: Unlimited
+
+Pokemon (14)
+1 Carnivine BST 9
+2 Remoraid BST 36
+1 Octillery BRS TG03
+1 Plusle FST 89
+1 Minun FST 90
+2 Sylveon V BRS TG14
+2 Sylveon VMAX BRS TG15
+2 Falinks ASR TG07
+1 Zygarde EVS 118
+1 Zangoose CRE 120
+
+Trainer (32)
+1 Fan of Waves BST 127
+1 Super Rod PAL 188
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+2 Pokégear 3.0 UNB 182
+2 Switch SVI 194
+1 Ribbon Badge EVS 155
+1 Rapid Strike Scroll of Swirls BST 131
+2 Korrina's Focus BST 128
+1 Judge FLI 108
+1 Siebold CRE 153
+3 Youngster SVI 198
+1 Brawly CRE 131
+4 Professor's Research (Professor Oak) CEL 023
+2 Boss's Orders ASC 183
+2 Tower of Waters BST 138
+
+Energy (14)
+4 Spiral Energy CRE 159
+4 Rapid Strike Energy BST 140
+6 Psychic Energy SUM 168
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

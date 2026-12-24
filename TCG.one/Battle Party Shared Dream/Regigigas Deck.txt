@@ -1,0 +1,40 @@
+## Deck: Battle Party SD - Regigigas Deck
+## Format: Unlimited
+
+Pokemon (13)
+2 Regice ASR 37
+2 Regieleki ASR 51
+2 Regirock ASR 75
+2 Registeel ASR 108
+3 Regidrago EVS 124
+2 Regigigas ASR 130
+
+Trainer (31)
+3 Switch Cart ASR 154
+2 Energy Search SVI 172
+2 Super Rod PAL 188
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+1 Hisuian Heavy Ball ASR 146
+1 Choice Belt BRS 135
+1 Klara CRE 145
+1 Judge FLI 108
+4 Cynthia's Ambition BRS 138
+2 Youngster SVI 198
+4 Professor's Research (Professor Oak) CEL 023
+2 Boss's Orders ASC 183
+
+Energy (16)
+1 Gift Energy LOR 171
+1 Double Turbo Energy BRS 151
+2 Luminous Energy PAL 191
+2 Grass Energy SUM 164
+2 Fire Energy SUM 165
+2 Water Energy SUM 166
+2 Lightning Energy SUM 167
+2 Fighting Energy SUM 169
+2 Metal Energy SUM 171
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

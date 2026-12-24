@@ -1,0 +1,35 @@
+## Deck: Battle Party SD - Tyranitar V Deck
+## Format: Unlimited
+
+Pokemon (14)
+2 Kubfu CRE 93
+3 Houndour BST 95
+3 Houndoom BRS TG10
+2 Tyranitar V BST 154
+2 Single Strike Urshifu CRE 108
+1 Mawile BST 100
+1 Tauros CRE 115
+
+Trainer (32)
+3 Urn of Vitality BST 139
+1 Super Rod PAL 188
+2 Dark Patch ASR 139
+4 Nest Ball SVI 181
+4 Ultra Ball SVI 196
+2 Switch SVI 194
+1 Single Strike Scroll of Scorn BST 133
+1 Karen's Conviction CRE 144
+2 Bruno BST 121
+1 Judge FLI 108
+3 Youngster SVI 198
+4 Professor's Research (Professor Oak) CEL 023
+2 Boss's Orders ASC 183
+2 Tower of Darkness BST 137
+
+Energy (14)
+4 Single Strike Energy BST 141
+10 Darkness Energy SUM 170
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
