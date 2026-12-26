@@ -1,0 +1,36 @@
+## Deck: 大师战略卡组-多龙巴鲁托ex
+## Format: Expanded
+
+Pokemon (15)
+2 Munkidori ASC 99
+1 Fezandipiti ex ASC 288
+4 Dreepy ASC 158
+1 Tatsugiri SVP 118
+4 Drakloak ASC 159
+3 Dragapult ex ASC 160
+
+Trainer (36)
+4 Arven OBF 186
+4 Iono PAL 185
+2 Professor's Research SVP 223
+2 Boss's Orders RCL 154
+2 Artazon PAL 171
+2 Nest Ball SUM 123
+4 Buddy-Buddy Poffin ASC 184
+2 Night Stretcher ASC 196
+2 Earthen Vessel PAR 163
+4 Ultra Ball 30C 128
+2 Counter Catcher CIN 91
+2 Rescue Board PRE 126
+2 Exp. Share SVI 174
+2 Technical Machine: Evolution PAR 178
+
+Energy (9)
+1 Neo Upper Energy TEF 162
+4 Luminous Energy PAL 191
+2 Psychic Energy SUM 168
+2 Fire Energy SUM 165
+
+Total: 60
+
+## Built with TCG ONE — tcg.one

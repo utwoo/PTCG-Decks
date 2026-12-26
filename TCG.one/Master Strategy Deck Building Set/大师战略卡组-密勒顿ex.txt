@@ -1,0 +1,33 @@
+## Deck: 大师战略卡组-密勒顿ex
+## Format: Expanded
+
+Pokemon (7)
+1 Raichu V BRS 158
+1 Raikou V BRS 48
+2 Iron Hands ex PRE 154
+2 Miraidon ex PAF 243
+1 Squawkabilly ex SVP 160
+
+Trainer (36)
+4 Boss's Orders RCL 154
+4 Professor's Research SVP 223
+4 Arven OBF 186
+2 Town Store OBF 196
+2 Super Rod PAL 188
+2 Ultra Ball 30C 128
+4 Electric Generator PAF 79
+4 Switch Cart ASR 154
+4 Nest Ball SUM 123
+2 Bravery Charm PAL 173
+2 Forest Seal Stone SIT 156
+1 Rescue Board PRE 126
+1 Heavy Baton TEF 151
+
+Energy (17)
+2 Double Turbo Energy BRS 151
+15 Fighting Energy SUM 169
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b2f9bb0288069114127663b
