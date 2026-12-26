@@ -1,0 +1,34 @@
+## Deck: 嗨皮组合5-喷火驼
+## Format: Standard (SVI–ASC)
+
+Pokemon (15)
+2 Charcadet PAR 25
+4 Numel PAF 11
+1 Chi-Yu PAR 29
+1 Entei OBF 30
+2 Armarouge PAF 15
+4 Camerupt OBF 32
+1 Chatot TEF 132
+
+Trainer (29)
+4 Nemona PAF 82
+2 Professor's Research SVP 223
+1 Judge FLI 108
+1 Mela PAR 167
+2 Team Star Grunt OBF 195
+3 Youngster SVI 198
+4 Nest Ball SUM 123
+1 Super Rod PAL 188
+2 Pokémon Catcher DLR 129
+3 Ultra Ball 30C 128
+2 Switch 30C 127
+2 Deduction Kit SSP 171
+2 Exp. Share SVI 174
+
+Energy (16)
+16 Fire Energy SUM 165
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b2f943f28806911412765ff
