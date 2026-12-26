@@ -1,5 +1,5 @@
 ## Deck: 嗨皮组合5-来悲粗茶
-## Format: Standard (SVI–ASC)
+## Format: Expanded
 
 Pokemon (15)
 1 Teal Mask Ogerpon DRI 26

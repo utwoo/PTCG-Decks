@@ -1,5 +1,5 @@
 ## Deck: 嗨皮组合5-喷火驼
-## Format: Standard (SVI–ASC)
+## Format: Expanded
 
 Pokemon (15)
 2 Charcadet PAR 25
