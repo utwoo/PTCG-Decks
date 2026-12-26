@@ -1,36 +1,36 @@
-## Deck: 嗨皮组合5-快龙
+## Deck: 嗨皮组合5-超梦
 ## Format: Standard (SVI–ASC)
 
 Pokemon (15)
-1 Delibird PAL 46
-1 Paldean Tauros PAL 41
-1 Zeraora TEF 57
-1 Tatsugiri PAR 141
-4 Dratini OBF 157
-3 Dragonair OBF 158
-2 Dragonite ex OBF 159
-1 Zangoose SSP 149
-1 Flamigo SVI 165
+2 Mewtwo ex PAR 58
+1 Oricorio JTG 65
+1 Mawile OBF 89
+1 Xerneas SSP 88
+1 Latios PAR 73
+3 Natu PAR 71
+2 Xatu PAR 72
+2 Espeon OBF 86
+2 Eevee OBF 166
 
 Trainer (29)
-3 Youngster SVI 198
-4 Nemona PAF 82
+1 Tulip PAR 181
+2 Roark PAR 173
 2 Professor's Research SVP 223
+4 Nemona PAF 82
+3 Youngster SVI 198
 1 Judge FLI 108
-1 Cook FST 228
-2 Surfer ASC 200
-2 Switch 30C 127
-1 Super Rod PAL 188
-1 Energy Search SSH 161
-2 Pokémon Catcher DLR 129
-3 Potion SUM 127
-3 Ultra Ball 30C 128
 4 Nest Ball SUM 123
+1 Super Rod PAL 188
+2 Pokémon Catcher DLR 129
+2 Energy Switch FFI 89
+3 Ultra Ball 30C 128
+2 Switch 30C 127
+2 Energy Retrieval PRC 126
 
 Energy (16)
-8 Lightning Energy SUM 167
-8 Water Energy SUM 166
+16 Psychic Energy SUM 168
 
 Total: 60
 
 ## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b2f920428806911412765f3
