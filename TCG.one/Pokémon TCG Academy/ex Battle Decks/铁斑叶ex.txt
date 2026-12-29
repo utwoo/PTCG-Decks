@@ -1,0 +1,32 @@
+## Deck: ex Battle-铁斑叶ex
+## Format: Expanded
+
+Pokemon (21)
+3 Gloom OBF 2
+1 Iron Leaves ex TEF 25
+1 Maractus PAF 3
+4 Oddish OBF 1
+2 Phantump TWM 12
+3 Tangela TWM 1
+2 Tangrowth TWM 2
+2 Trevenant TWM 13
+1 Tropius PAL 7
+2 Vileplume MEW 45
+
+Trainer (21)
+4 Great Ball PAL 183
+1 Jacq SVI 175
+3 Nemona SVI 180
+3 Poké Ball SVI 185
+2 Professor Turo's Scenario PAR 171
+2 Rika PAR 172
+2 Switch SUM 132
+4 Youngster SVI 198
+
+Energy (18)
+18 Grass Energy SUM 164
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b33d4086fb37c5067f46f8d
