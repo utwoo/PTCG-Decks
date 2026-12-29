@@ -1,0 +1,40 @@
+## Deck: Pokémon TCG Academy - Rapid Strike Urshifu VMAX
+## Format: Expanded
+
+Pokemon (17)
+2 Cinccino SSH 147
+3 Falinks BST 83
+1 Galarian Zigzagoon SSH 117
+2 Minccino SSH 145
+2 Octillery BST 37
+2 Rapid Strike Urshifu V BST 87
+2 Rapid Strike Urshifu VMAX BST 88
+3 Remoraid BST 36
+
+Trainer (31)
+2 Boss's Orders (Ghetsis) PAL 172
+1 Cheryl BST 123
+2 Escape Rope BUS 114
+2 Evolution Incense SSH 163
+1 Fan of Waves BST 127
+2 Korrina's Focus BST 128
+3 Level Ball BST 129
+3 Marnie SSH 169
+1 Ordinary Rod SSH 171
+1 Pal Pad SVI 182
+3 Professor's Research SHF 60
+4 Quick Ball SSH 179
+2 Switch SUM 132
+1 Tool Scrapper RCL 168
+2 Tower of Waters BST 138
+1 Net Ball LOT 187
+
+Energy (12)
+4 Fighting Energy SUM 169
+4 Rapid Strike Energy BST 140
+4 Stone F Energy VIV 164
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b3326596fb37c5067f462c6

@@ -1,0 +1,35 @@
+## Deck: Pokémon TCG Academy - Single Strike Urshifu VMAX
+## Format: Expanded
+
+Pokemon (15)
+3 Houndoom BST 179
+4 Houndour BST 95
+2 Oranguru VIV 199
+2 Single Strike Urshifu V BST 85
+2 Single Strike Urshifu VMAX BST 86
+2 Stonjourner BST 84
+
+Trainer (33)
+2 Boss's Orders (Ghetsis) PAL 172
+1 Bruno BST 121
+2 Escape Rope BUS 114
+3 Evolution Incense SSH 163
+3 Marnie SSH 169
+1 Ordinary Rod SSH 171
+4 Professor's Research SHF 60
+4 Quick Ball SSH 179
+2 Single Strike Scroll of Scorn BST 133
+2 Energy Switch SUM 117
+1 Tool Scrapper RCL 168
+4 Tower of Darkness BST 137
+4 Urn of Vitality BST 139
+
+Energy (12)
+4 Fighting Energy SUM 169
+4 Single Strike Energy BST 141
+4 Stone F Energy VIV 164
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b3322726fb37c5067f46131

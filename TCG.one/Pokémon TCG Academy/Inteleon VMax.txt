@@ -1,0 +1,35 @@
+## Deck: Pokémon TCG Academy - Inteleon VMax
+## Format: Expanded
+
+Pokemon (19)
+2 Drizzile SSH 56
+2 Frosmoth SSH 64
+2 Galarian Zigzagoon SSH 117
+2 Inteleon SSH 58
+2 Inteleon V RCL 49
+2 Inteleon VMAX RCL 50
+3 Snom SSH 63
+3 Sobble SSH 55
+1 Suicune DAA 37
+
+Trainer (31)
+3 Air Balloon SSH 156
+2 Bird Keeper DAA 159
+3 Boss's Orders (Ghetsis) PAL 172
+2 Capacious Bucket RCL 156
+2 Evolution Incense SSH 163
+4 Great Ball SSH 164
+3 Marnie SSH 169
+1 Ordinary Rod SSH 171
+4 Professor's Research SHF 60
+4 Quick Ball SSH 179
+2 Net Ball LOT 187
+1 Training Court RCL 169
+
+Energy (10)
+10 Water Energy SUM 166
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b334a1a6fb37c5067f464c6

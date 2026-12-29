@@ -1,0 +1,35 @@
+## Deck: Pokémon TCG Academy - Origin Forme Palkia VSTAR
+## Format: Expanded
+## URL: https://tcg.one/decks/pokmon-tcg-academy-origin-forme-palkia-vstar/6b3346f46fb37c5067f464aa
+
+Pokemon (15)
+3 Bibarel BRS 121
+3 Bidoof BRS 120
+2 Hisuian Basculin ASR 43
+1 Manaphy BRS 41
+3 Origin Forme Palkia V ASR 39
+1 Radiant Greninja ASR 46
+2 Origin Forme Palkia VSTAR ASR 40
+
+Trainer (36)
+4 Battle VIP Pass FST 225
+3 Boss's Orders (Ghetsis) PAL 172
+3 Choice Belt BRS 135
+1 Echoing Horn CRE 136
+2 Energy Search SSH 161
+2 Hisuian Heavy Ball ASR 146
+4 Irida ASR 147
+1 Klara CRE 145
+2 Lake Acuity LOR 160
+3 Melony CRE 146
+1 Roxanne ASR 150
+2 Switch SUM 132
+4 Trekking Shoes ASR 156
+4 Ultra Ball SVI 196
+
+Energy (9)
+9 Water Energy SUM 166
+
+Total: 60
+
+## Make and play your own decks at https://tcg.one

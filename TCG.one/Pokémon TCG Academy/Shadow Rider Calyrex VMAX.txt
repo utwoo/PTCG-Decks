@@ -1,0 +1,30 @@
+## Deck: Pokémon TCG Academy - Shadow Rider Calyrex VMAX
+## Format: Expanded
+
+Pokemon (12)
+3 Cresselia SWSHP SWSH114
+2 Galarian Articuno EVS 63
+1 Pumpkaboo CRI 40
+3 Shadow Rider Calyrex V CRE 74
+3 Shadow Rider Calyrex VMAX CRE 75
+
+Trainer (33)
+2 Air Balloon SSH 156
+3 Boss's Orders (Ghetsis) PAL 172
+4 Evolution Incense SSH 163
+4 Fog Crystal CRE 140
+2 Great Ball SSH 164
+4 Marnie SSH 169
+1 Ordinary Rod SSH 171
+4 Professor's Research SHF 60
+4 Quick Ball SSH 179
+2 Switch SUM 132
+3 Training Court RCL 169
+
+Energy (15)
+15 Psychic Energy SUM 168
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b3342006fb37c5067f4647f
