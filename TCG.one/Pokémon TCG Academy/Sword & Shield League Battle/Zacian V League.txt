@@ -1,4 +1,4 @@
-## Deck: Pokémon TCG Academy - Zacian V League
+## Deck: Sword & Shield League Battle-Zacian V League
 ## Format: Expanded
 
 Pokemon (13)
@@ -37,4 +37,3 @@ Energy (11)
 Total: 60
 
 ## Built with TCG ONE — tcg.one
-## http://tcg.one/decks/6b334a9f6fb37c5067f464c9

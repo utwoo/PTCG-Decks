@@ -1,6 +1,5 @@
-## Deck: Pokémon TCG Academy - Origin Forme Palkia VSTAR
+## Deck: Sword & Shield League Battle-Org. Forme Palkia VST
 ## Format: Expanded
-## URL: https://tcg.one/decks/pokmon-tcg-academy-origin-forme-palkia-vstar/6b3346f46fb37c5067f464aa
 
 Pokemon (15)
 3 Bibarel BRS 121
