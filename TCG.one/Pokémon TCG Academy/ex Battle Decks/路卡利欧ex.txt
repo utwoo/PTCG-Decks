@@ -1,0 +1,35 @@
+## Deck: ex Battle-路卡利欧ex
+## Format: Expanded
+
+Pokemon (22)
+1 Annihilape SVI 109
+1 Cyclizar SVI 164
+1 Koraidon SVI 124
+2 Lechonk SVI 155
+1 Lucario ex SVP 17
+3 Mankey SVI 107
+1 Medicham SVI 111
+2 Meditite SVI 110
+2 Oinkologne SVI 157
+2 Primeape SVI 108
+3 Riolu SVI 112
+3 Squawkabilly SVI 162
+
+Trainer (20)
+2 Energy Retrieval SVI 171
+1 Jacq SVI 175
+4 Nemona SVI 180
+2 Nest Ball SUM 123
+1 Pokégear 3.0 SVI 186
+2 Potion SVI 188
+2 Switch SUM 132
+2 Ultra Ball SVI 196
+4 Youngster SVI 198
+
+Energy (18)
+18 Fighting Energy SUM 169
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b335cda6fb37c5067f46691

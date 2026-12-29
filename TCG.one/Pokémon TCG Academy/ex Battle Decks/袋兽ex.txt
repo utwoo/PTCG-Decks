@@ -1,0 +1,35 @@
+## Deck: ex Battle-袋兽ex
+## Format: Expanded
+
+Pokemon (21)
+1 Arboliva SVI 23
+2 Bouffalant OBF 174
+2 Breloom SVI 4
+3 Dolliv SVI 22
+1 Kangaskhan ex SVP 55
+1 Linoone OBF 168
+3 Shroomish SVI 3
+2 Shuckle OBF 5
+4 Smoliv SVI 21
+2 Zigzagoon OBF 167
+
+Trainer (21)
+1 Boss's Orders (Ghetsis) PAL 172
+4 Great Ball PAL 183
+1 Jacq SVI 175
+4 Nemona SVI 180
+2 Nest Ball SVI 181
+1 Pal Pad SVI 182
+1 Pokégear 3.0 SVI 186
+1 Potion SVI 188
+1 Ryme OBF 194
+2 Switch SUM 132
+3 Youngster SVI 198
+
+Energy (18)
+18 Grass Energy SUM 164
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b3367c66fb37c5067f466c5

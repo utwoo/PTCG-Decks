@@ -1,0 +1,34 @@
+## Deck: ex Battle-电龙ex
+## Format: Expanded
+
+Pokemon (22)
+1 Ampharos ex SVP 16
+2 Flaaffy SVP 15
+1 Flamigo SVI 165
+3 Kilowattrel SVI 79
+3 Mareep SVI 66
+1 Miraidon SVI 80
+2 Rotom SVI 69
+1 Staraptor SVI 150
+2 Staravia SVI 149
+3 Starly SVI 148
+3 Wattrel SVI 77
+
+Trainer (20)
+2 Energy Retrieval SVI 171
+1 Jacq SVI 175
+4 Nemona SVI 180
+2 Nest Ball SVI 181
+1 Pokégear 3.0 SVI 186
+2 Potion SVI 188
+2 Switch SUM 132
+2 Ultra Ball SVI 196
+4 Youngster SVI 198
+
+Energy (18)
+18 Lightning Energy SUM 167
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b3358d76fb37c5067f46606

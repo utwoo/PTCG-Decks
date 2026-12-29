@@ -1,0 +1,31 @@
+## Deck: ex Battle-巨锻匠ex
+## Format: Expanded
+
+Pokemon (22)
+3 Drifblim SVI 90
+4 Drifloon SVI 89
+3 Espathra SVI 103
+3 Flittle SVI 101
+1 Squawkabilly SVI 162
+4 Tinkatink PAL 100
+1 Tinkaton ex SVP 31
+3 Tinkatuff PAL 103
+
+Trainer (20)
+1 Energy Retrieval SVI 171
+4 Great Ball PAL 183
+1 Jacq SVI 175
+4 Nemona SVI 180
+2 Nest Ball SVI 181
+2 Pal Pad SVI 182
+2 Pokégear 3.0 SVI 186
+2 Switch SUM 132
+2 Youngster SVI 198
+
+Energy (18)
+18 Psychic Energy SUM 168
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b33628c6fb37c5067f466ab

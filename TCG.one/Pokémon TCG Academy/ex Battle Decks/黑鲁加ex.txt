@@ -1,0 +1,33 @@
+## Deck: ex Battle-黑鲁加ex
+## Format: Expanded
+
+Pokemon (20)
+3 Eevee OBF 166
+2 Houndoom OBF 133
+1 Houndoom ex SVP 103
+3 Houndour OBF 131
+2 Lokix PAR 122
+2 Morpeko PAR 121
+3 Nymble PAR 13
+2 Seviper PAL 137
+2 Umbreon OBF 130
+
+Trainer (22)
+2 Energy Sticker MEW 159
+4 Great Ball PAL 183
+1 Jacq SVI 175
+4 Nemona SVI 180
+2 Nest Ball SVI 181
+2 Potion SVI 188
+2 Rika PAR 172
+2 Roark PAR 173
+1 Switch SUM 132
+2 Youngster SVI 198
+
+Energy (18)
+18 Darkness Energy SUM 170
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b336ab66fb37c5067f466d0

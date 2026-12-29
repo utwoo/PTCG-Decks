@@ -1,0 +1,30 @@
+## Deck: ex Battle-密勒顿ex
+## Format: Expanded
+
+Pokemon (20)
+2 Cyclizar SVI 164
+3 Electrode PAL 67
+2 Kilowattrel SVI 79
+1 Miraidon ex SVP 143
+3 Pikachu MEW 25
+2 Raichu PAF 19
+4 Voltorb PAL 66
+3 Wattrel SVI 77
+
+Trainer (22)
+2 Electric Generator SVI 170
+4 Great Ball PAL 183
+1 Jacq SVI 175
+4 Nemona SVI 180
+3 Nest Ball SVI 181
+2 Rika PAR 172
+3 Switch SUM 132
+3 Youngster SVI 198
+
+Energy (18)
+18 Lightning Energy SUM 167
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b336f466fb37c5067f466e8

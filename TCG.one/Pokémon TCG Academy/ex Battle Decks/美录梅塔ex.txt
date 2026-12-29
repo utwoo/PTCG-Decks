@@ -1,0 +1,32 @@
+## Deck: ex Battle-美录梅塔ex
+## Format: Expanded
+
+Pokemon (19)
+2 Bronzong OBF 145
+2 Bronzor OBF 144
+1 Melmetal ex SVP 104
+3 Meltan OBF 152
+2 Orthworm PAL 151
+3 Revavroom SVI 142
+4 Varoom OBF 154
+2 Zacian PAR 136
+
+Trainer (22)
+2 Energy Sticker MEW 159
+4 Great Ball PAL 183
+1 Jacq SVI 175
+3 Nemona SVI 180
+2 Nest Ball SVI 181
+1 Potion SVI 188
+1 Rika PAR 172
+3 Roark PAR 173
+3 Switch SUM 132
+2 Youngster SVI 198
+
+Energy (19)
+19 Metal Energy SUM 171
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b336b526fb37c5067f466d2
