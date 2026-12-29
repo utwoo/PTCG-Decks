@@ -1,0 +1,36 @@
+## Deck: 嗨皮组合5-超梦
+## Format: Expanded
+
+Pokemon (15)
+2 Mewtwo ex PAR 58
+1 Oricorio JTG 65
+1 Mawile OBF 89
+1 Xerneas SSP 88
+1 Latios PAR 73
+3 Natu PAR 71
+2 Xatu PAR 72
+2 Espeon OBF 86
+2 Eevee OBF 166
+
+Trainer (29)
+1 Tulip PAR 181
+2 Roark PAR 173
+2 Professor's Research SVP 223
+4 Nemona PAF 82
+3 Youngster SVI 198
+1 Judge FLI 108
+4 Nest Ball SUM 123
+1 Super Rod PAL 188
+2 Pokémon Catcher DLR 129
+2 Energy Switch FFI 89
+3 Ultra Ball 30C 128
+2 Switch 30C 127
+2 Energy Retrieval PRC 126
+
+Energy (16)
+16 Psychic Energy SUM 168
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b2f920428806911412765f3

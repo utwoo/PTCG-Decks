@@ -1,0 +1,33 @@
+## Deck: 大师战略卡组-赛富豪ex
+## Format: Expanded
+
+Pokemon (14)
+4 Gimmighoul SSP 97
+1 Mew ex PAF 232
+1 Fezandipiti ex ASC 288
+4 Gholdengo ex PRE 164
+2 Dunsparce PAL 156
+2 Dudunsparce PRE 80
+
+Trainer (35)
+4 Iono PAL 185
+2 Boss's Orders RCL 154
+4 Arven OBF 186
+2 Ciphermaniac's Codebreaking PRE 104
+2 Artazon PAL 171
+4 Superior Energy Retrieval PAL 189
+4 Ultra Ball 30C 128
+2 Earthen Vessel PAR 163
+4 Buddy-Buddy Poffin ASC 184
+1 Prime Catcher PRE 119
+2 Night Stretcher ASC 196
+2 Nest Ball SUM 123
+2 Technical Machine: Evolution PAR 178
+
+Energy (11)
+11 Metal Energy SUM 171
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b2f9daf2880691141276654
