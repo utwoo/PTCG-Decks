@@ -1,0 +1,37 @@
+## Deck: League Battle-火箭队超梦ex联盟
+## Format: Expanded
+
+Pokemon (17)
+1 Team Rocket's Articuno DRI 51
+2 Team Rocket's Crobat ex DRI 122
+2 Team Rocket's Golbat DRI 121
+3 Team Rocket's Mewtwo ex DRI 81
+1 Team Rocket's Mimikyu DRI 87
+3 Team Rocket's Spidops DRI 20
+3 Team Rocket's Tarountula DRI 19
+2 Team Rocket's Zubat DRI 120
+
+Trainer (31)
+2 Energy Switch SVI 173
+2 Night Stretcher SFA 61
+1 Scramble Switch SSP 186
+2 Switch SUM 132
+2 Team Rocket's Archer DRI 170
+4 Team Rocket's Ariana DRI 171
+3 Team Rocket's Factory DRI 173
+2 Team Rocket's Giovanni DRI 174
+1 Team Rocket's Petrel DRI 176
+4 Team Rocket's Proton DRI 177
+4 Team Rocket's Transceiver DRI 178
+4 Ultra Ball SVI 196
+
+Energy (12)
+2 Darkness Energy SUM 170
+3 Grass Energy SUM 164
+3 Psychic Energy SUM 168
+4 Team Rocket's Energy DRI 182
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b34bd606fb37c5067f48ad7

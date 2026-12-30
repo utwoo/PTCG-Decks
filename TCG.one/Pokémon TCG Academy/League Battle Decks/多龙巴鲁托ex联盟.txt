@@ -1,0 +1,38 @@
+## Deck: League Battle-多龙巴鲁托ex联盟
+## Format: Expanded
+
+Pokemon (21)
+4 Dragapult ex TWM 130
+4 Drakloak TWM 129
+4 Dreepy TWM 128
+1 Fezandipiti ex SFA 38
+3 Natu PAR 71
+2 Tatsugiri TWM 131
+3 Xatu PAR 72
+
+Trainer (29)
+3 Arven SVI 166
+1 Boss's Orders (Ghetsis) PAL 172
+4 Buddy-Buddy Poffin TEF 144
+1 Counter Catcher PAR 160
+2 Earthen Vessel PAR 163
+3 Iono PAL 185
+1 Mela PAR 167
+1 Professor Turo's Scenario PAR 171
+2 Rare Candy SVI 191
+2 Rescue Board TEF 159
+1 Super Rod PAL 188
+1 Switch SUM 132
+1 Technical Machine: Devolution PAR 177
+1 Technical Machine: Evolution PAR 178
+4 Ultra Ball SVI 196
+1 Unfair Stamp TWM 165
+
+Energy (10)
+4 Fire Energy SUM 165
+6 Psychic Energy SUM 168
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b34b9b86fb37c5067f48ac3

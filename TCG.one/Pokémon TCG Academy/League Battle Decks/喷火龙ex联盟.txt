@@ -1,0 +1,34 @@
+## Deck: League Battle-喷火龙ex联盟
+## Format: Expanded
+
+Pokemon (20)
+3 Charizard ex OBF 125
+4 Charmander PAF 7
+3 Charmeleon PAF 8
+3 Moltres MEW 146
+2 Pidgeot ex OBF 164
+2 Pidgeotto MEW 17
+3 Pidgey MEW 16
+
+Trainer (30)
+2 Artazon PAL 171
+2 Arven SVI 166
+2 Boss's Orders (Ghetsis) PAL 172
+4 Buddy-Buddy Poffin TEF 144
+1 Defiance Band SVI 169
+4 Iono PAL 185
+1 Prime Catcher TEF 157
+2 Professor's Research SHF 60
+4 Rare Candy SVI 191
+1 Super Rod PAL 188
+1 Switch SUM 132
+2 Technical Machine: Evolution PAR 178
+4 Ultra Ball SVI 196
+
+Energy (10)
+10 Fire Energy SUM 165
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b34b7cc6fb37c5067f48a3d

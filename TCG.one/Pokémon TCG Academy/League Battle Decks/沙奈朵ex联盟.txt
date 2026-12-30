@@ -1,0 +1,33 @@
+## Deck: League Battle-沙奈朵ex联盟
+## Format: Expanded
+
+Pokemon (18)
+1 Cresselia LOR 74
+3 Drifloon SVI 89
+3 Gardevoir ex SVI 86
+4 Kirlia SIT 68
+1 Lumineon V BRS 40
+1 Mew ex MEW 151
+1 Radiant Greninja ASR 46
+4 Ralts SIT 67
+
+Trainer (29)
+2 Artazon PAL 171
+2 Arven SVI 166
+2 Boss's Orders (Ghetsis) PAL 172
+3 Bravery Charm PAL 173
+4 Iono PAL 185
+1 Jacq SVI 175
+4 Nest Ball SVI 181
+3 Professor's Research SHF 60
+3 Rare Candy SVI 191
+1 Super Rod PAL 188
+4 Ultra Ball SVI 196
+
+Energy (13)
+13 Psychic Energy SUM 168
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b34baa56fb37c5067f48ace
