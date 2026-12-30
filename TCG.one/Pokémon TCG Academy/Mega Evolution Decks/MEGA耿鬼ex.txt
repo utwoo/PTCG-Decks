@@ -1,0 +1,39 @@
+## Deck: Mega Evolution-MEGA耿鬼ex
+## Format: Expanded
+
+Pokemon (17)
+1 Eternatus PFL 69
+4 Gastly PFL 54
+1 Haunter PFL 55
+1 Haunter MEP 27
+2 Mega Gengar ex PFL 56
+2 Sableye PFL 59
+2 Seviper PFL 62
+2 Toxel PFL 67
+2 Toxtricity PFL 68
+
+Trainer (30)
+2 Arven SVI 166
+2 Boss's Orders (Ghetsis) PAL 172
+2 Buddy-Buddy Poffin TEF 144
+1 Dawn PFL 87
+1 Grimsley's Move PFL 90
+1 Iono PAF 80
+4 Lillie's Determination MEG 119
+1 Mega Signal MEG 121
+3 Nest Ball SVI 181
+2 Night Stretcher SFA 61
+1 Pokégear 3.0 BLK 84
+2 Punk Helmet PFL 92
+2 Rare Candy MEG 125
+2 Risky Ruins MEG 127
+2 Switch MEG 130
+2 Ultra Ball MEG 131
+
+Energy (13)
+13 Darkness Energy SUM 170
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b34c4bb6fb37c5067f48b77

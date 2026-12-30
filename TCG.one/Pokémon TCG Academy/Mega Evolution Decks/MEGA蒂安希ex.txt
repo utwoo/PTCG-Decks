@@ -1,0 +1,38 @@
+## Deck: Mega Evolution-MEGA蒂安希ex
+## Format: Expanded
+
+Pokemon (16)
+2 Alcremie PFL 44
+1 Cresselia PFL 39
+2 Grumpig MEG 63
+2 Mega Diancie ex PFL 41
+1 Meloetta PFL 40
+1 Meloetta MEP 26
+2 Milcery PFL 43
+2 Mimikyu PFL 42
+2 Spoink MEG 62
+1 Zacian PFL 45
+
+Trainer (30)
+2 Air Balloon BLK 79
+2 Arven SVI 166
+2 Boss's Orders MEG 114
+2 Buddy-Buddy Poffin TEF 144
+1 Iono PAF 80
+4 Lillie's Determination MEG 119
+2 Mystery Garden MEG 122
+3 Nest Ball SVI 181
+2 Night Stretcher SFA 61
+1 Professor's Research SHF 60
+2 Switch MEG 130
+2 Ultra Ball MEG 131
+1 Wally's Compassion MEG 132
+4 Wondrous Patch PFL 94
+
+Energy (14)
+14 Psychic Energy SUM 168
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b34c85a6fb37c5067f48b91
