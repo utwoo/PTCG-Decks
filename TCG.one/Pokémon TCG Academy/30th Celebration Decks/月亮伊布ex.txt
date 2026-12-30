@@ -1,0 +1,38 @@
+## Deck: 30th Celebration-月亮伊布ex
+## Format: Expanded
+
+Pokemon (17)
+2 Chi-Yu PBL 59
+1 Eevee 30C 116
+2 Eevee 30C 118
+1 Emolga CRI 30
+3 Toxel 30C 58
+1 Toxtricity 30C 59
+1 Toxtricity 30C 60
+2 Umbreon ex 30C 92
+1 Yveltal 30C 100
+3 Zeraora 30C 57
+
+Trainer (30)
+2 Air Balloon ASC 181
+3 Boss's Orders MEG 114
+1 Brock's Scouting JTG 146
+2 Buddy-Buddy Poffin TEF 144
+2 Hilda WHT 84
+2 Iris's Fighting Spirit JTG 149
+4 Lillie's Determination MEG 119
+2 Night Stretcher ASC 196
+4 Poké Pad 30C 126
+2 Pokégear 3.0 BLK 84
+2 Switch 30C 127
+4 Ultra Ball 30C 128
+
+Energy (13)
+8 Darkness Energy SVI 265
+3 Lightning Energy SVI 262
+2 Voltaic Lightning Energy PBL 84
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b34c26a6fb37c5067f48aef
