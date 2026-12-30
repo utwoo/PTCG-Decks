@@ -1,0 +1,33 @@
+## Deck: Deluxe Battle-故勒顿ex
+## Format: Expanded
+
+Pokemon (14)
+3 Great Tusk TEF 96
+4 Koraidon TEF 119
+2 Koraidon ex TEF 120
+4 Sandy Shocks TEF 98
+1 Sandy Shocks ex PAR 108
+
+Trainer (32)
+4 Ancient Booster Energy Capsule PAR 159
+1 Boss's Orders (Ghetsis) PAL 172
+1 Cook FST 228
+3 Earthen Vessel PAR 163
+2 Explorer's Guidance TEF 147
+4 Nest Ball SVI 181
+3 Professor Sada's Vitality PAR 170
+3 Professor's Research SHF 60
+2 Ryme OBF 194
+1 Super Rod PAL 188
+3 Switch SUM 132
+2 Ultra Ball SVI 196
+3 Youngster SVI 198
+
+Energy (14)
+8 Fighting Energy SUM 169
+6 Fire Energy SUM 165
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b34b3086fb37c5067f48a1f

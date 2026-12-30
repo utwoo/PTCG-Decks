@@ -1,0 +1,32 @@
+## Deck: Deluxe Battle-九尾ex
+## Format: Expanded
+
+Pokemon (16)
+3 Ninetales ex MEW 38
+2 Paldean Tauros PAL 28
+4 Ponyta SIT 21
+3 Rapidash SIT 22
+4 Vulpix OBF 28
+
+Trainer (31)
+3 Earthen Vessel PAR 163
+2 Energy Retrieval SVI 171
+2 Jacq SVI 175
+1 Jubilife Village ASR 148
+3 Judge SVI 176
+4 Nest Ball SVI 181
+1 Pal Pad SVI 182
+3 Professor's Research SHF 60
+1 Super Rod PAL 188
+2 Switch SUM 132
+3 Ultra Ball SVI 196
+3 Youngster SVI 198
+3 Zisu ASR 159
+
+Energy (13)
+13 Fire Energy SUM 165
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b34abc36fb37c5067f48795

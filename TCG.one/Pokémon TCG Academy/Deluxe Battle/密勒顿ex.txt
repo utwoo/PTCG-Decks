@@ -1,0 +1,33 @@
+## Deck: Deluxe Battle-密勒顿ex
+## Format: Expanded
+
+Pokemon (14)
+3 Iron Hands TEF 61
+2 Iron Jugulis TEF 139
+2 Iron Valiant TEF 79
+1 Iron Valiant ex PAR 89
+4 Miraidon TEF 121
+2 Miraidon ex TEF 122
+
+Trainer (32)
+2 Boss's Orders (Ghetsis) PAL 172
+2 Ciphermaniac's Codebreaking TEF 145
+2 Energy Retrieval SVI 171
+4 Future Booster Energy Capsule PAR 164
+2 Nest Ball SVI 181
+2 Professor Turo's Scenario PAR 171
+4 Professor's Research SHF 60
+2 Rika PAR 172
+1 Super Rod PAL 188
+4 Switch SUM 132
+3 Techno Radar PAR 180
+4 Youngster SVI 198
+
+Energy (14)
+8 Lightning Energy SUM 167
+6 Psychic Energy SUM 168
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b34b3fe6fb37c5067f48a27

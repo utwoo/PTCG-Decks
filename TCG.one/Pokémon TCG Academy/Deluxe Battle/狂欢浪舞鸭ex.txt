@@ -1,0 +1,35 @@
+## Deck: Deluxe Battle-狂欢浪舞鸭ex
+## Format: Expanded
+
+Pokemon (20)
+2 Arctibax PAL 59
+2 Baxcalibur PAL 60
+1 Bruxish SVI 51
+3 Frigibax PAL 57
+2 Indeedee SVI 153
+2 Quaquaval ex PAL 52
+4 Quaxly SVI 52
+3 Quaxwell SVI 53
+1 Radiant Greninja ASR 46
+
+Trainer (28)
+2 Energy Retrieval SVI 171
+2 Energy Search SVI 172
+2 Escape Rope BUS 114
+3 Irida ASR 147
+2 Jacq SVI 175
+1 Klara CRE 145
+2 Lake Acuity LOR 160
+4 Nest Ball SVI 181
+3 Professor's Research SHF 60
+2 Rare Candy SVI 191
+3 Ultra Ball SVI 196
+2 Youngster SVI 198
+
+Energy (12)
+12 Water Energy SUM 166
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b34aaa26fb37c5067f48784
