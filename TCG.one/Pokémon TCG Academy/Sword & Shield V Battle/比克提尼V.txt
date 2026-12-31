@@ -1,0 +1,35 @@
+## Deck: Sword & Shield V Battle-比克提尼V
+## Format: Expanded
+
+Pokemon (20)
+2 Chatot VIV 139
+1 Cinccino SSH 147
+2 Cinderace SSH 34
+2 Minccino SSH 146
+2 Ninetales SSH 23
+3 Raboot SSH 32
+3 Scorbunny SSH 30
+1 Turtonator SSH 29
+1 Victini V SWSHP SWSH104
+3 Vulpix SSH 22
+
+Trainer (22)
+2 Bede SSH 157
+2 Dan RCL 158
+1 Evolution Incense SSH 163
+2 Great Ball SSH 164
+2 Gym Trainer SHF 59
+4 Hop SSH 165
+2 Level Ball BST 129
+2 Milo RCL 161
+2 Professor's Research SHF 60
+1 Sonia RCL 167
+2 Switch SSH 183
+
+Energy (18)
+18 Fire Energy SUM 165
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b35df836fb37c5067f49c22

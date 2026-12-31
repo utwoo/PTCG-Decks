@@ -1,0 +1,33 @@
+## Deck: Sword & Shield V Battle-代欧奇希斯V
+## Format: Expanded
+
+Pokemon (21)
+3 Baltoy BRS 58
+2 Claydol BRS 59
+1 Cresselia CRE 64
+1 Deoxys V SWSHP SWSH266
+2 Drifblim ASR 64
+3 Drifloon ASR 63
+2 Gardevoir CRE 61
+3 Kirlia ASR 61
+4 Ralts ASR 60
+
+Trainer (21)
+2 Bug Catcher FST 226
+1 Cook FST 228
+2 Evolution Incense SSH 163
+4 Great Ball SSH 164
+2 Gym Trainer SHF 59
+4 Hop SSH 165
+1 Lucky Ice Pop EVS 150
+2 Shauna FST 240
+1 Sonia RCL 167
+2 Switch Cart ASR 154
+
+Energy (18)
+18 Psychic Energy SUM 168
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b34fef16fb37c5067f48cff

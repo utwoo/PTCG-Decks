@@ -1,0 +1,33 @@
+## Deck: Sword & Shield V Battle-超梦V
+## Format: Expanded
+
+Pokemon (21)
+1 Cinccino BRS 125
+3 Hatenna CRE 71
+2 Hatterene CRE 73
+3 Hattrem CRE 72
+2 Indeedee SHF 56
+2 Lunatone PGO 34
+1 Mewtwo V SWSHP SWSH223
+2 Minccino SSH 146
+2 Starmie BRS 55
+3 Staryu BRS 30
+
+Trainer (21)
+4 Barry BRS 130
+2 Bug Catcher FST 226
+2 Egg Incubator PGO 66
+1 Energy Switch SSH 162
+2 Evolution Incense SSH 163
+4 Great Ball SSH 164
+3 Lure Module PGO 67
+2 Shauna FST 240
+1 Switch SSH 183
+
+Energy (18)
+18 Psychic Energy SUM 168
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b35c52e6fb37c5067f49b5a

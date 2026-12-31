@@ -1,0 +1,33 @@
+## Deck: Sword & Shield V Battle-捷拉奥拉V
+## Format: Expanded
+
+Pokemon (21)
+2 Boltund SSH 76
+2 Heliolisk FST 99
+3 Helioptile FST 98
+3 Luxio FST 92
+2 Luxray RCL 62
+4 Shinx FST 91
+1 Thundurus CRE 52
+3 Yamper SSH 74
+1 Zeraora V SWSHP SWSH263
+
+Trainer (21)
+2 Bug Catcher FST 226
+2 Escape Rope BST 125
+2 Evolution Incense SSH 163
+4 Great Ball SSH 164
+2 Gym Trainer SHF 59
+4 Hop SSH 165
+1 Lady LOR 159
+1 Potion SSH 177
+2 Shauna FST 240
+1 Sonia RCL 167
+
+Energy (18)
+18 Lightning Energy SUM 167
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b35e0d76fb37c5067f49c2c

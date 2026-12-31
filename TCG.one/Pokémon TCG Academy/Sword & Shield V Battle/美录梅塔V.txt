@@ -1,0 +1,31 @@
+## Deck: Sword & Shield V Battle-美录梅塔V
+## Format: Expanded
+
+Pokemon (21)
+3 Cobalion CRE 114
+4 Galarian Meowth FST 180
+3 Galarian Perrserker FST 181
+2 Magearna VIV 128
+1 Melmetal V SWSHP SWSH224
+3 Pidove PGO 61
+3 Tranquill PGO 62
+2 Unfezant PGO 63
+
+Trainer (21)
+4 Barry BRS 130
+2 Bug Catcher FST 226
+2 Egg Incubator PGO 66
+2 Evolution Incense SSH 163
+4 Great Ball SSH 164
+3 Lure Module PGO 67
+1 Metal Saucer SSH 170
+2 Shauna FST 240
+1 Switch SSH 183
+
+Energy (18)
+18 Metal Energy SUM 171
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b35c3e76fb37c5067f49b56

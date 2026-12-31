@@ -1,0 +1,32 @@
+## Deck: Sword & Shield V Battle-鬃岩狼人V
+## Format: Expanded
+
+Pokemon (21)
+4 Diglett CRE 76
+3 Dugtrio CRE 77
+4 Galarian Farfetch'd RCL 94
+3 Galarian Sirfetch'd RCL 95
+1 Lycanroc V SWSHP SWSH199
+2 Onix FST 138
+2 Steelix CEC 139
+2 Sudowoodo SSH 100
+
+Trainer (21)
+2 Bug Catcher FST 226
+1 Cook FST 228
+2 Escape Rope BST 125
+2 Evolution Incense SSH 163
+4 Great Ball SSH 164
+2 Gym Trainer SHF 59
+4 Hop SSH 165
+1 Potion SSH 177
+2 Shauna FST 240
+1 Sonia RCL 167
+
+Energy (18)
+18 Fighting Energy SUM 169
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b3502a26fb37c5067f48d2c

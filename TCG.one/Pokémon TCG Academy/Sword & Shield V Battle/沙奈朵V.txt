@@ -1,0 +1,35 @@
+## Deck: Sword & Shield V Battle-沙奈朵V
+## Format: Expanded
+
+Pokemon (20)
+2 Clefable VIV 64
+2 Clefairy VIV 63
+2 Dragapult RCL 91
+3 Drakloak RCL 90
+3 Dreepy RCL 89
+1 Gardevoir V SWSHP SWSH105
+2 Granbull DAA 71
+2 Hawlucha RCL 148
+3 Snubbull DAA 70
+
+Trainer (22)
+1 Bede SSH 157
+2 Dan RCL 158
+2 Evolution Incense SSH 163
+2 Great Ball SSH 164
+2 Gym Trainer SHF 59
+4 Hop SSH 165
+2 Level Ball BST 129
+1 Potion SSH 177
+2 Professor's Research SHF 60
+1 Sonia RCL 167
+1 Strange Canned Food CPA 66
+2 Switch SSH 183
+
+Energy (18)
+18 Psychic Energy SUM 168
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b34ffdb6fb37c5067f48d00

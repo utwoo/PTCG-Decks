@@ -1,0 +1,34 @@
+## Deck: Sword & Shield V Battle-妙蛙花V
+## Format: Expanded
+
+Pokemon (21)
+3 Durant SSH 8
+1 Eldegoss SHF 15
+2 Gogoat VIV 18
+2 Gossifleur SHF 14
+2 Heracross RCL 6
+2 Indeedee SHF 56
+3 Skiddo VIV 17
+1 Venusaur V SWSHP SWSH100
+3 Yanma SHF 1
+2 Yanmega SHF 2
+
+Trainer (21)
+2 Bede SSH 157
+4 Dan RCL 158
+1 Evolution Incense SSH 163
+2 Great Ball SSH 164
+2 Gym Trainer SHF 59
+4 Hop SSH 165
+1 Pokémon Catcher SSH 175
+2 Potion SSH 177
+1 Sonia RCL 167
+2 Switch SSH 183
+
+Energy (18)
+18 Grass Energy SUM 164
+
+Total: 60
+
+## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b35ca6a6fb37c5067f49b8b
