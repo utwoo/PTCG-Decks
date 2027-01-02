@@ -27,7 +27,7 @@ Trainer (36)
 4 Switch SUM 132
 1 Tag Call CEC 206
 1 Viridian Forest TEU 156
-3 Great Ball SUM 119
+3 Scoop Up Net RCL 165
 
 Energy (11)
 1 Aurora Energy SSH 186
@@ -37,3 +37,4 @@ Energy (11)
 Total: 60
 
 ## Built with TCG ONE — tcg.one
+## http://tcg.one/decks/6b39191960b160511b33c8b8
